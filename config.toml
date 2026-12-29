@@ -3,7 +3,7 @@
 # ====================================================================
 
 baseURL = "https://taitootsu-timba.github.io/nikki/"
-languageCode = "ja"
+locale = "ja"
 title = "Preparando..."
 theme = "ananke"
 
