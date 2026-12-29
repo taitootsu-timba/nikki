@@ -2,12 +2,12 @@
 #  Preparando... Hugo Configuration (GitHub Pages Edition)
 # ====================================================================
 
-baseURL = "https://taitootsu-timba.github.io/nikki/"
+baseURL = "https://preparando.3ojos.org/"
 locale = "ja"
 title = "Preparando..."
 theme = "ananke"
 
-# GitHub Pagesのサブディレクトリ配下でリンクを壊さないための設定
+# カスタムドメイン配下のリンク設定
 relativeURLs = false
 canonifyURLs = true
 uglyURLs = false
